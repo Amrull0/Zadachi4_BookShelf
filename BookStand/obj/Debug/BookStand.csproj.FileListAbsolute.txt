@@ -1,0 +1,11 @@
+D:\Проект. и раз\BookStand\BookStand\bin\Debug\BookStand.exe.config
+D:\Проект. и раз\BookStand\BookStand\bin\Debug\BookStand.exe
+D:\Проект. и раз\BookStand\BookStand\bin\Debug\BookStand.pdb
+D:\Проект. и раз\BookStand\BookStand\obj\Debug\BookStand.csproj.AssemblyReference.cache
+D:\Проект. и раз\BookStand\BookStand\obj\Debug\BookStand.Properties.Resources.resources
+D:\Проект. и раз\BookStand\BookStand\obj\Debug\BookStand.csproj.GenerateResource.cache
+D:\Проект. и раз\BookStand\BookStand\obj\Debug\BookStand.csproj.CoreCompileInputs.cache
+D:\Проект. и раз\BookStand\BookStand\obj\Debug\BookStand.exe
+D:\Проект. и раз\BookStand\BookStand\obj\Debug\BookStand.pdb
+D:\Проект. и раз\BookStand\BookStand\obj\Debug\BookStand.exe.config
+D:\Проект. и раз\BookStand\BookStand\obj\Debug\BookStand.Form1.resources
